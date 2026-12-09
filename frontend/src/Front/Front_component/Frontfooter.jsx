@@ -41,7 +41,7 @@ const Frontfooter = () => {
 
                                 <li className="icon1">
                                     <a
-                                        href="#"
+                                        href="https://www.linkedin.com/in/yash-sain-68356a409"
                                         className="btn-floating btn-sm text-black"
                                     >
                                         <i className="bi bi-linkedin" />

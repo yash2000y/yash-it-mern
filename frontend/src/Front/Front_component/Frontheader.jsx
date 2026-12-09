@@ -56,7 +56,7 @@ const Frontheader = () => {
                         </a>
 
                         <a
-                            href="#"
+                            href="https://www.linkedin.com/in/yash-sain-68356a409"
                             className="mx-2 text-dark fs-5"
                         >
                             <i className="bi bi-linkedin"></i>
@@ -98,7 +98,7 @@ const Frontheader = () => {
                                     <Link to="/"
                                         className="nav-link border-0 bg-transparent "
                                         aria-current="page"
-                                        onClick={ closeOffcanvas}
+                                        onClick={closeOffcanvas}
                                     >Home
                                     </Link>
                                 </li>
@@ -195,7 +195,11 @@ const Frontheader = () => {
                                     </a>
                                 </li>
                                 <li className="nav-icon mx-lg-2 fs-4 fw-light">
-                                    <a className="nav-icon text-light-emphasis  " href="#">
+                                    <a
+                                        className="nav-icon text-light-emphasis  " href="https://www.linkedin.com/in/yash-sain-68356a409"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
                                         {" "}
                                         <i className="bi bi-linkedin" />
                                     </a>
